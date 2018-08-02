@@ -46,15 +46,3 @@ The technologies chosen for the system were picked based on two main criteria. F
 ### [JQuery](http://schema.org/Organization)
 ***
 ### [MySQL](https://mysql.com/)
-
-
-
-
-
-
-
-***
-
-***
-
-***
