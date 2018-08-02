@@ -1,4 +1,4 @@
-# SiteTriks is an Enterprise level .Net Core Content Management System focused on speed and quality.
+# [SiteTriks is an Enterprise level .Net Core Content Management System focused on speed and quality](https://sitetriks.com).
 
 The CMS has been architected to take as much advantage as possible from .Net Core and the Entity Framework. It is designed around a modular approach to allow using only what a user needs, without forcing them to add widgets and functionalities to the system they do not need or make use of.  
 
@@ -6,33 +6,35 @@ SiteTriks allows for a splitting of the code into multiple assemblies with the a
 
 The technologies chosen for the system were picked based on two main criteria. Flexibility, to allow simple expansion of the system, and the ability to use SiteTriks as a base for any Web-based application. The second consideration in the choice of technologies was the popularity and availability of development resources. This allows for a wide array of developers to learn and be able to use the full extent of the system without unnecessarily introducing a steep learning curve.  
 
-*     Custom modules with access to the core functionality and content.
-*     Extensive widget configuration.
-*     Dynamic views that do not require a page reload.
-*     User-friendly content editing experience.
-*     Out of the box error tracking and logging.
-*     Full support for custom background support using HangFire.
-*     Database first approach for managing and extending database data and structure.
-*     Two tier configuration storage
-*     Quicker load time
-*     Simpler and faster development
-*     Modular Design
-*     Extensibility
-*     Custom UI controls
-*     Free access to the views (HTML structure of the front and backend widgets).
-*     Resource friendly
-*     Sitemap generator following Google’s latest best practices.
+**Key Advantages:**
 
-**## Technologies:**
+-  Custom modules with access to the core functionality and content.
+-  Extensive widget configuration.
+-  Dynamic views that do not require a page reload.
+-  User-friendly content editing experience.
+-  Out of the box error tracking and logging.
+-  Full support for custom background support using HangFire.
+-  Database first approach for managing and extending database data and structure.
+-  Two tier configuration storage.
+-  Quicker load time.
+-  Simpler and faster development.
+-  Modular Design.
+-  Extensibility.
+-  Custom UI controls.
+-   Free access to the views (HTML structure of the front and backend widgets).
+-   Resource friendly.
+-  Sitemap generator following Google’s latest best practices
 
-### .NET CORE
-### Entity Framework
-### ADO .NET
-### HTML 5
-### JQuery
-### Bootstrap
-### Ajax
-### Hangfire
-### SQL
-### MySQL
+## Technologies:
+
+### .NET CORE                       ### Bootstrap
+### Entity Framework                ### Ajax
+### ADO .NET                        ### Hangfire
+### HTML 5                          ### SQL
+### JQuery                          ### MySQL
+
+
+
+
+
 
