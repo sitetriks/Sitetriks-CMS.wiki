@@ -27,14 +27,34 @@ The technologies chosen for the system were picked based on two main criteria. F
 
 ## Technologies:
 
-### .NET CORE                       ### Bootstrap
-### Entity Framework                ### Ajax
-### ADO .NET                        ### Hangfire
-### HTML 5                          ### SQL
-### JQuery                          ### MySQL
+### [.NET CORE](https://microsoft.com/net/learn/what-is-dotnet/)                       
+***
+### [Bootstrap](https://getbootstrap.com)
+***
+### [Entity Framework](https://docs.microsoft.com/en-us/ef/)       
+***
+### [Ajax](http://api.jquery.com/jquery.ajax/)
+***
+### [ADO .NET](https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/ado-net-overview/)
+***
+### [Hangfire](https://hangfire.io/)
+***
+### [HTML 5](https://en.wikipedia.org/wiki/HTML5)
+***
+### [SQL](https://en.wikipedia.org/wiki/SQL)
+***
+### [JQuery](http://schema.org/Organization)
+***
+### [MySQL](https://mysql.com/)
 
 
 
 
 
 
+
+***
+
+***
+
+***
