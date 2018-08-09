@@ -1,6 +1,12 @@
 # [SiteTriks is an Enterprise level .Net Core Content Management System focused on speed and quality](https://sitetriks.com).
 
+The system supports both SQL and MySQL databases and could be hosted on various server configurations.
+
+![Sitetriks Core Structure](http://prntscr.com/kgop6y)
+
 The CMS has been architected to take as much advantage as possible from .Net Core and the Entity Framework. It is designed around a modular approach to allow using only what a user needs, without forcing them to add widgets and functionalities to the system they do not need or make use of.  
+
+![Sitetriks Core Architecture](http://prntscr.com/kgon8y)
 
 SiteTriks allows for a splitting of the code into multiple assemblies with the ability to add or remove things with ease. This approach allows for developing components for a SiteTriks application as well as systems that are located in a self-contained unit, which in turn would be easy to export and reuse.
 
