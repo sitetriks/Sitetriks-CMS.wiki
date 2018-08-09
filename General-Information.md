@@ -2,7 +2,7 @@
 
 The system supports both SQL and MySQL databases and could be hosted on various server configurations.
 
-![Sitetriks Core Structure](https://previews.dropbox.com/p/thumb/AAI_-oM6tfq341_hn6GiJnp-5Oj-IOzafuYeFAnjpPAy9ZOC6T7DTyHAS160e78DFxwwrVmC9Xhi_usAnxWFcphfMxdYMTKgw-Lh4TppoHqRzZhNvzk16eKcQZzwo7Tpu0T8uAKA_tEplCC69JxEH-lPKzcF2f30zZADM6vnQFsK6RUfeJrsBsp0UOLBMaw9dn-w7-2eV71Trm-cKCj03hQSLRRIgzlIJHM0MrFgvRwnCg/p.jpeg?size=1280x960&size_mode=3)
+![Sitetriks Core Structure](https://previews.dropbox.com/p/thumb/AAI_-oM6tfq341_hn6GiJnp-5Oj-IOzafuYeFAnjpPAy9ZOC6T7DTyHAS160e78DFxwwrVmC9Xhi_usAnxWFcphfMxdYMTKgw-Lh4TppoHqRzZhNvzk16eKcQZzwo7Tpu0T8uAKA_tEplCC69JxEH-lPKzcF2f30zZADM6vnQFsK6RUfeJrsBsp0UOLBMaw9dn-w7-2eV71Trm-cKCj03hQSLRRIgzlIJHM0MrFgvRwnCg/p.jpeg?size=800x600&size_mode=3)
 
 The CMS has been architected to take as much advantage as possible from .Net Core and the Entity Framework. It is designed around a modular approach to allow using only what a user needs, without forcing them to add widgets and functionalities to the system they do not need or make use of.  
 
