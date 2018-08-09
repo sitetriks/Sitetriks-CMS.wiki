@@ -2,7 +2,7 @@
 
 The system supports both SQL and MySQL databases and could be hosted on various server configurations.
 
-![Sitetriks Core Structure](https://www.dropbox.com/s/fvxrs9cui4dz2n4/Core%20Structure.jpg?dl=0)
+![Sitetriks Core Structure](https://www.dropbox.com/s/499nhcsxk7t6had/Core%20Structure.jpg?dl=0)
 
 The CMS has been architected to take as much advantage as possible from .Net Core and the Entity Framework. It is designed around a modular approach to allow using only what a user needs, without forcing them to add widgets and functionalities to the system they do not need or make use of.  
 
