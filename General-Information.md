@@ -2,11 +2,11 @@
 
 The system supports both SQL and MySQL databases and could be hosted on various server configurations.
 
-![Sitetriks Core Structure](https://previews.dropbox.com/p/thumb/AAI_-oM6tfq341_hn6GiJnp-5Oj-IOzafuYeFAnjpPAy9ZOC6T7DTyHAS160e78DFxwwrVmC9Xhi_usAnxWFcphfMxdYMTKgw-Lh4TppoHqRzZhNvzk16eKcQZzwo7Tpu0T8uAKA_tEplCC69JxEH-lPKzcF2f30zZADM6vnQFsK6RUfeJrsBsp0UOLBMaw9dn-w7-2eV71Trm-cKCj03hQSLRRIgzlIJHM0MrFgvRwnCg/p.jpeg?size=800x600&size_mode=3)
+![core_structure](https://user-images.githubusercontent.com/19167203/43955883-b20dfa82-9caa-11e8-8f6d-47b14150733f.jpg)
 
 The CMS has been architected to take as much advantage as possible from .Net Core and the Entity Framework. It is designed around a modular approach to allow using only what a user needs, without forcing them to add widgets and functionalities to the system they do not need or make use of.  
 
-![Sitetriks Core Architecture](https://www.dropbox.com/s/7ggx1i9ue7el9et/Core%20Architecture.jpg?dl=0)
+![core_architecture](https://user-images.githubusercontent.com/19167203/43955881-b1eb2246-9caa-11e8-8e66-af6023efdf7c.jpg)
 
 SiteTriks allows for a splitting of the code into multiple assemblies with the ability to add or remove things with ease. This approach allows for developing components for a SiteTriks application as well as systems that are located in a self-contained unit, which in turn would be easy to export and reuse.
 
