@@ -4,11 +4,11 @@ The system supports both SQL and MySQL databases and could be hosted on various 
 
 ![core_structure](https://user-images.githubusercontent.com/19167203/43955883-b20dfa82-9caa-11e8-8f6d-47b14150733f.jpg)
 
-The CMS has been architected to take as much advantage as possible from .Net Core and the Entity Framework. It is designed around a modular approach to allow using only what a user needs, without forcing them to add widgets and functionalities to the system they do not need or make use of.  
+Sitetriks has been designed with a vision for a modular system and permits the users to install and maintain only the modules and controls that the user needs. Of corse, being based on a the .Net Core functionality, the content management system takes as much advantage of the technology and the Entity framework.
 
 ![core_architecture](https://user-images.githubusercontent.com/19167203/43955881-b1eb2246-9caa-11e8-8e66-af6023efdf7c.jpg)
 
-SiteTriks allows for a splitting of the code into multiple assemblies with the ability to add or remove things with ease. This approach allows for developing components for a SiteTriks application as well as systems that are located in a self-contained unit, which in turn would be easy to export and reuse.
+The code could be split into multiple assemblies allowing the ability to add and remove bits and pieces easily. The perks of this approach are especially evident when it comes to the development of additional components and functionalities. Last but not least, each separate module and component could be easily exported or reused elsewhere within the system.
 
 The technologies chosen for the system were picked based on two main criteria. Flexibility, to allow simple expansion of the system, and the ability to use SiteTriks as a base for any Web-based application. The second consideration in the choice of technologies was the popularity and availability of development resources. This allows for a wide array of developers to learn and be able to use the full extent of the system without unnecessarily introducing a steep learning curve.  
 
