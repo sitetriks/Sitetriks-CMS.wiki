@@ -2,7 +2,7 @@ There are various approaches when it comes to the development of a new content i
 
 ### Approach 1. Dynamic Module and Dynamic View Templates - (Requires a more basic skill set.)
 
-Further information regarding the functionalities and capabilities are discussed in SiteTriks' videos that are specific to the [dynamic modules](https://www.youtube.com/results?search_query=sitetriks).
+Further information regarding the functionalities and capabilities are discussed in [SiteTriks' videos](https://www.youtube.com/results?search_query=sitetriks) that are specific to the dynamic modules.
 
 Required skills:
 - Knowledge of Razor View Engine
