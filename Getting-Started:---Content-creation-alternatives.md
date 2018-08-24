@@ -2,7 +2,7 @@ There are various approaches when it comes to the development of a new content i
 
 ### Approach 1. Dynamic Module and Dynamic View Templates - (Requires a more basic skill set.)
 
-Further information regarding the functionalities and capabilities are discussed in SiteTriks' videos that are specific to the [dynamic modules](https://www.youtube.com/results?search_query=sitetriks+-+dynamic).
+Further information regarding the functionalities and capabilities are discussed in SiteTriks' videos that are specific to the [dynamic modules](https://www.youtube.com/results?search_query=sitetriks).
 
 Required skills:
 - Knowledge of Razor View Engine
@@ -16,7 +16,7 @@ This approach is intended for expanding the content and/or an easy editing exper
 
 ### Approach 2. MAking use of the Dynamic Module, the Dynamic View Templates and the Endpoints.
 
-For more information on the functionality, how to use it and a small demonstration of the capabilities of this combination, please visit the [tutorial series](https://www.youtube.com/results?search_query=sitetriks+-+dynamic).
+For more information on the functionality, how to use it and a small demonstration of the capabilities of this combination, please visit the [tutorial series](https://www.youtube.com/results?search_query=sitetriks).
 
 Adding Endpoints to the mix allows developers to have basic access directly to the database, and therefore expanding the capabilities for customizing SiteTriks CMS without the need for deploying a new version of the application. 
 
